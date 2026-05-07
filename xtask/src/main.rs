@@ -14,6 +14,12 @@ const BOOKS: &[(&str, &str, &str, &str)] = &[
         "bridge",
     ),
     (
+        "c-cpp-book-cn",
+        "Rust for C/C++ Programmers中文",
+        "Move semantics, RAII, FFI, embedded, no_std",
+        "bridge",
+    ),
+    (
         "csharp-book",
         "Rust for C# Programmers",
         "Best for Swift / C# / Java developers",
